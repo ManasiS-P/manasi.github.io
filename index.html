@@ -1,0 +1,110 @@
+<!-- ================= INDEX.HTML ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasi | Portfolio</title>
+
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background:#f5f7fa; color:#333; }
+
+        header {
+            background: linear-gradient(135deg, #4a90e2, #6fc3ff);
+            color:white; text-align:center; padding:40px 20px;
+        }
+
+        .profile-pic {
+            width:120px; height:120px; border-radius:50%; border:4px solid white;
+        }
+
+        nav { margin-top:15px; }
+        nav a {
+            color:white; margin:0 10px; text-decoration:none; font-weight:bold;
+            padding:8px 12px; border-radius:6px; transition:0.3s;
+        }
+        nav a:hover { background:rgba(255,255,255,0.2); }
+
+        .container { width:90%; max-width:900px; margin:auto; padding:20px 0; }
+
+        section {
+            background:white; margin:20px 0; padding:20px;
+            border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 { color:#4a90e2; margin-bottom:10px; }
+
+        ul { list-style:none; display:flex; flex-wrap:wrap; gap:10px; }
+        li { background:#eef3fc; padding:8px 12px; border-radius:20px; }
+
+        footer { text-align:center; padding:15px; background:#333; color:white; }
+
+        @media(max-width:600px){ ul{flex-direction:column;} }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="/Users/suhaspatil/manasi/Portfolio/profile_pic.png" class="profile-pic">
+    <h1>Manasi</h1>
+    <p>Python & AI Enthusiast | Backend Developer</p>
+
+    <nav>
+        <a href="index.html">About & Skills</a>
+        <a href="project.html">Project</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Hello! I'm Manasi, a Python and AI enthusiast currently building my skills through hands-on projects.
+        I have experience with Django Rest Framework and API integrations like NetSuite.
+        I enjoy solving real-world problems using backend systems and data.
+    </p>
+
+    <h2 style="margin-top:20px;">Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>Django & DRF</li>
+        <li>API Integration</li>
+        <li>HTML & CSS</li>
+        <li>Machine Learning Basics</li>
+        <li>Git & GitHub</li>
+    </ul>
+</section>
+
+<!-- EXPERIENCE SECTION -->
+<section>
+    <h2>Experience</h2>
+
+    <h3>Backend Development & API Integration (Learning / Projects)</h3>
+    <p style="margin-top:5px;">
+        Working on real-world backend development tasks using Django Rest Framework.
+        Focused on integrating external APIs such as NetSuite and Zoho WorkDrive,
+        handling authentication, and building scalable backend logic.
+    </p>
+
+    <ul style="margin-top:10px;">
+        <li>Built API integrations using OAuth authentication</li>
+        <li>Worked on data fetching, filtering, and processing</li>
+        <li>Developed backend logic for vendor portals</li>
+        <li>Handled file upload and automation workflows</li>
+    </ul>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Manasi | Portfolio</p>
+</footer>
+
+</body>
+</html>
+
+

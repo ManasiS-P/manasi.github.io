@@ -1,0 +1,95 @@
+<!-- ================= PROJECT.HTML ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasi | Project</title>
+
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background:#f5f7fa; color:#333; }
+
+        header {
+            background: linear-gradient(135deg, #4a90e2, #6fc3ff);
+            color:white; text-align:center; padding:40px 20px;
+        }
+
+        nav { margin-top:15px; }
+        nav a {
+            color:white; margin:0 10px; text-decoration:none; font-weight:bold;
+            padding:8px 12px; border-radius:6px; transition:0.3s;
+        }
+        nav a:hover { background:rgba(255,255,255,0.2); }
+
+        .container { width:90%; max-width:900px; margin:auto; padding:20px 0; }
+
+        section {
+            background:white; margin:20px 0; padding:20px;
+            border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 { color:#4a90e2; margin-bottom:10px; }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: auto;
+        }
+
+        /* Make footer stick to bottom */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            flex: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Project</h1>
+
+    <nav>
+        <a href="index.html">About & Skills</a>
+        <a href="project.html">Project</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>Titanic Capstone Project</h2>
+    <p>
+    Built and deployed a complete end-to-end machine learning system that predicts passenger survival on the Titanic using historical data, integrated into a production-style Django web application.<br><br>
+      
+    <ul>
+       <li>Developed and evaluated classification models including Logistic Regression and Random Forest, achieving ~81% accuracy and ~0.78 F1-score on survival prediction.</li>
+       <li>Performed advanced data preprocessing and feature engineering, including title-based age imputation, family size calculation, age binning, and categorical encoding.</li>
+       <li>Implemented Stratified K-Fold Cross-Validation to ensure robust model evaluation on an imbalanced dataset.</li>
+       <li>Deployed the trained ML model inside a Django web application to provide real-time predictions with probability scores.</li>
+       <li>Designed and built interactive user input forms, validation logic, and prediction result pages.</li>
+       <li>Integrated SQLite database to store prediction history, including input data, prediction outcomes, and timestamps.</li>
+       <li>Built a complete ML pipeline from raw data → model training → deployment → user-facing application.</li>
+       <li>Applied software engineering best practices, including modular architecture, version control with Git, and reproducible environments.</li><br>
+       </ul>
+
+    GitHub: https://github.com/teritox/Titanic-Capstone-Project
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Manasi | Portfolio</p>
+</footer>
+
+</body>
+</html>
